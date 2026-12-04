@@ -64,3 +64,12 @@ input,select,textarea{width:100%;padding:8px;border:1px solid var(--ln);border-r
 .car .sl.im::after{content:"";position:absolute;inset:0;background:linear-gradient(#0004,#0004) center/cover,var(--bgi) center/contain no-repeat}
 .car .sl.im.rc::before{display:none}.car .sl.im.rc::after{background:linear-gradient(#0004,#0004) center/cover,var(--bgi) center/cover}
 .car .sl.im>*{position:relative;z-index:2}
+
+.dn2{align-items:stretch;margin:20px 0}.dn2 .img{min-height:260px}.dn2 .don{display:flex;flex-direction:column;justify-content:center}
+
+.gi2{font-size:34px;line-height:1.2;margin-bottom:4px}
+
+.mes{margin:22px 0 8px;color:var(--pri);border-bottom:2px solid var(--acc);padding-bottom:4px}
+.ev{display:flex;gap:14px;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px;margin:8px 0}
+.fe{min-width:64px;text-align:center;background:var(--pri);color:#fff;border-radius:10px;padding:8px 4px;display:flex;flex-direction:column;justify-content:center;font-family:system-ui,sans-serif}
+.fe b{font-size:26px;line-height:1}.fe span{text-transform:uppercase;font-size:12px;letter-spacing:1px}.ev h4{margin:0 0 4px}.ev p{margin:4px 0 0}
